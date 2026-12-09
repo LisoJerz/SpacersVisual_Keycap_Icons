@@ -36,6 +36,11 @@
   </p>
 </div>
 
+## Planned Keycaps
+- **Letters & Digits:** all letters (`A–Z`) and numbers (`0–9`)
+- **Punctuation:** standard punctuation keys
+- **Modifiers & Control:** `Tab`, `Caps Lock`, `Shift`, `Ctrl`, `Alt`, `Space`, `Enter`, `Backspace`
+
 ## Related Projects
 - [SpacersVisual](https://github.com/LisoJerz/SpacersVisual) — custom pixel font serving as the base for this icon set.
 - [spacer_goes_fishing](https://github.com/LisoJerz/spacer_goes_fishing) — the main game that **SPACER'S VISUAL KEYCAP ICONS** is built for *(WIP)*.
